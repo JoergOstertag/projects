@@ -22,8 +22,9 @@
 #     1. erstes Argument
 #     2. Umgebungsvariable SCANNER_HOST
 #     3. Konfigurationsdatei 3d-scanner/host in $CLAUDE_CONFIG_DIR,
-#        ~/bin/claude/config oder ${XDG_CONFIG_HOME:-~/.config}
-#        (erste nicht leere Zeile, "#" leitet einen Kommentar ein)
+#        ~/bin/config, ~/bin/claude/config (alter Ort) oder
+#        ${XDG_CONFIG_HOME:-~/.config} - erste nicht leere Zeile,
+#        "#" leitet einen Kommentar ein
 #     4. Vorgabe 3d-scanner.local - der mDNS-Name aus config.h
 #        (MDNS_NAME); je nach Router auch als 3d-scanner.fritz.box
 #
@@ -66,7 +67,8 @@ fi
 # Adresse: Argument, Umgebung, Konfigurationsdatei, mDNS-Vorgabe (siehe --man)
 [ -z "$host" ] && host="${SCANNER_HOST:-}"
 if [ -z "$host" ]; then
-    for verzeichnis in "${CLAUDE_CONFIG_DIR:-}" "$HOME/bin/claude/config" \
+    for verzeichnis in "${CLAUDE_CONFIG_DIR:-}" "$HOME/bin/config" \
+                       "$HOME/bin/claude/config" \
                        "${XDG_CONFIG_HOME:-$HOME/.config}"; do
         [ -n "$verzeichnis" ] || continue
         datei="$verzeichnis/3d-scanner/host"
