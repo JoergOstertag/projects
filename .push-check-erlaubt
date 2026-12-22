@@ -1,0 +1,12 @@
+# Ausnahmen fuer git-push-check.py (dort --man, Abschnitt AUSNAHMEN).
+# Je Zeile ein Regex gegen "<pfad>:<art>:<fund>", "#" ist ein Kommentar.
+# Angelegt 2026-12-22 beim Bereinigen aller Repositories.
+
+# --- Mitgelieferte fremde Bibliotheken --------------------------------
+# Unter */libraries/ liegen unveraenderte Kopien fremder Arduino-
+# Bibliotheken. Die 32 Adressen und 2 MACs stehen in DEREN README,
+# Beispielen und Mitschnitten; sie stammen nicht aus diesem Netz und werden
+# hier nicht gepflegt. Eigener Code faellt weiter auf, weil der Regex den
+# Pfadteil /libraries/ verlangt.
+/libraries/.*:ip:
+/libraries/.*:mac:
