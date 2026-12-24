@@ -10,3 +10,9 @@
 # Pfadteil /libraries/ verlangt.
 /libraries/.*:ip:
 /libraries/.*:mac:
+
+# Die beiden WiFiManager-Kopien enthalten ein Wort aus der Namensliste als
+# allgemeinen Begriff (Schlagwort in library.json, Boardname, Beispielserver
+# im README) - kein Rechner- oder Netzname von hier. Nur diese zwei
+# Bibliotheken, nur die Art "name"; ergaenzt 2026-12-24.
+/libraries/ESP(Async)?_WiFiManager/.*:name:
