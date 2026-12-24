@@ -48,3 +48,11 @@ Helper Scripts
 --------------
 
 [Bin Dir](bin/README.md)
+
+
+Komplett-Check
+--------------
+
+"Mach einen Komplett-Check": Ablauf und Umfang stehen in
+[`doku/komplett-check.md`](doku/komplett-check.md), Skill
+`.claude/skills/komplett-check`, Bericht nach `doku/komplett-check/`.
