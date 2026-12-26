@@ -24,12 +24,6 @@ Things arround the ESP8266 and especially the Wemos-D1-Mini.
 Hardware working with ESP8266 and Wemos D1 mini.
 
 
-[3D-Things](3D-Things/README.md)
---------------------------------
-
-Various 3D-Things. Designs made in OpenScad.
-
-
 myOpenScadLib
 -------------
 

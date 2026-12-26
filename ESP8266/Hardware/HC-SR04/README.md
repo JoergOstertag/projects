@@ -16,6 +16,4 @@ HC-SR04 Ultrasonic Wave Detector Ranging Module for Arduino Distance Sensor
 
 ## Housing
 
-[Housing](../../../3D-Things/Ultrasonic-HC-SR04/)
-
-![Housing](../../../3D-Things/Ultrasonic-HC-SR04/stl/Ultrasonic-Housing.png)
+![Housing](img/Ultrasonic-Housing.png)

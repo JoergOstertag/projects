@@ -135,7 +135,7 @@ Sammlung aelterer Bastelprojekte und Beispiele (oeffentliches
 Repository). Kein gemeinsamer Build, keine Testsuite, keine eigene
 TODO- und Changelog-Datei: Befunde kommen in den Bericht, und was offen
 bleibt, nennt die Zusammenfassung an den Nutzer. Nennt der Nutzer einen
-Bereich ("... fuer 3D-Things"), nur diesen.
+Bereich ("... fuer ESP8266"), nur diesen.
 
 Die Bereiche:
 - Einstieg und Anleitungen: `programming/` (`README.md`,
@@ -146,7 +146,7 @@ Die Bereiche:
   `libraries/`), `Arduino/UNO/Multi-Function-Shield/`,
   `Arduino/DmxSimple-Artnet-DMX-ArduinoNetwork/`; `ESP32/HiGrow`
   (Beschreibung und Bilder).
-- 3D-Modelle: `3D-Things/` und `myOpenScadLib/` (OpenSCAD); `stl/` und
+- 3D-Modelle: `myOpenScadLib/` (OpenSCAD); `stl/` und
   Bilder erzeugt `bin/update-stl-and-images.sh` aus den `.scad`-Dateien.
 - `tasmota/` (Bilder), `bin/` (Hilfsskripte), `Jenkinsfile` (nur
   Platzhalter-Stufen mit `echo`).
